@@ -1,1 +1,164 @@
-<p>This is new repo</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simple CV</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#e5e5e5;
+    padding:30px;
+}
+
+.container{
+    width:800px;
+    max-width:100%;
+    margin:auto;
+    background:white;
+    padding:30px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+p{
+    margin:8px 0;
+    font-size:17px;
+}
+
+a{
+    color:#0066cc;
+}
+
+.section-title{
+    margin-top:25px;
+    margin-bottom:15px;
+    background:linear-gradient(#f5f5f5,#d4d4d4);
+    border:1px solid #555;
+    box-shadow:2px 2px 3px gray;
+    padding:6px 10px;
+    font-weight:bold;
+    font-size:20px;
+}
+
+ul{
+    margin-left:40px;
+    margin-bottom:10px;
+}
+
+li{
+    margin:8px 0;
+    font-size:17px;
+}
+
+.objective{
+    text-align:justify;
+    line-height:1.6;
+    margin-left:10px;
+}
+
+button{
+    margin-top:30px;
+    padding:10px 20px;
+    background:#222;
+    color:white;
+    border:none;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#444;
+}
+
+@media print{
+    button{
+        display:none;
+    }
+    body{
+        background:white;
+        padding:0;
+    }
+    .container{
+        box-shadow:none;
+        width:100%;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<p><strong>NAME :</strong> KARTIK PAL</p>
+
+<p><strong>DATE OF BIRTH :</strong> 20<sup>th</sup> JUNE 2004</p>
+
+<p><strong>ADDRESS :</strong> Laxmi Nagar, New Link Road,<br>
+Goregaon (West), Mumbai - 400104</p>
+
+<p><strong>PHONE :</strong> +91 7715087538</p>
+
+<p><strong>EMAIL ID :</strong>
+<a href="mailto:kpal03579@gmail.com">kpal03579@gmail.com</a>
+</p>
+
+<div class="section-title">EXPERIENCE</div>
+
+<ul>
+<li>Fresher.</li>
+</ul>
+
+<div class="section-title">CAREER OBJECTIVES</div>
+
+<p class="objective">
+Aim to be associated with a progressive organization which offers an
+excellent atmosphere to prove myself by utilizing all my educational
+and technical knowledge into practice and gain valuable experience
+for the development and growth of the organization.
+</p>
+
+<div class="section-title">ACADEMIC DETAILS</div>
+
+<ul>
+<li>12<sup>th</sup> Pass from Ravindra Bharti High School & Junior College (Science Stream)</li>
+<li>10<sup>th</sup> Pass from Mitha Nagar M.P.S High School</li>
+</ul>
+
+<div class="section-title">SOFT AND TECHNICAL SKILLS</div>
+
+<ul>
+<li>Languages: English, Hindi & Marathi</li>
+<li>MS Office</li>
+<li>Basic Computer Skills & Internet Surfing</li>
+<li>Typing</li>
+<li>Basic Tally</li>
+</ul>
+
+<div class="section-title">HOBBIES AND INTEREST</div>
+
+<ul>
+<li>Travelling</li>
+<li>Book Reading</li>
+<li>Cooking</li>
+</ul>
+
+<button onclick="printCV()">Print / Save as PDF</button>
+
+</div>
+
+<script>
+function printCV(){
+    window.print();
+}
+</script>
+
+</body>
+</html>
